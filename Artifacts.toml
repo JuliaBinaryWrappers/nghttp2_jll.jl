@@ -1,170 +1,170 @@
 [[nghttp2]]
 arch = "aarch64"
-git-tree-sha1 = "83a8287091ad830533df0267a5ca95e2fa54de6f"
+git-tree-sha1 = "596ee13b6ae5cb349eeeb6bc63c2797293694133"
 os = "macos"
 
     [[nghttp2.download]]
-    sha256 = "71616419353c03994473a942f1a8408835b5528a059b4a8edb3cce74f79c8376"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "8add7c8e28f665d2ac3a1569edcac019733ee64199094f143ba2f98f877bf556"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-apple-darwin.tar.gz"
 [[nghttp2]]
 arch = "aarch64"
-git-tree-sha1 = "75b29db288c4907fdb26bb9b20ee8deae271ae02"
+git-tree-sha1 = "399e015184efb49a8beaf09a423517cbe3a0da0f"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "80d5f96a0ef66989db9af31bb54e1175f83f0dd567fc729fc640aa949ce9bf61"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "4130de4caea413f807fcd499798b9afea10ebb14c4ee561da260b31e181c7568"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-linux-gnu.tar.gz"
 [[nghttp2]]
 arch = "aarch64"
-git-tree-sha1 = "1684e14ea93c8a1af3b4a6a49dec9a635a276290"
+git-tree-sha1 = "f6e961ae46476c884fb1d1f8c3796c31cfcb7720"
 libc = "musl"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "228acc80e034a659694fb42452751ba723cb3c2f26c7725e1c248a4bef034e5b"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.aarch64-linux-musl.tar.gz"
+    sha256 = "14b51c06c6a8379a2faab11f1e95db21d85e6700d519a91ee373924298bf5d06"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-linux-musl.tar.gz"
 [[nghttp2]]
 arch = "aarch64"
-git-tree-sha1 = "50fae114a9ac7cf1f59d56dc528928cc9557329c"
+git-tree-sha1 = "8d690be4d0b927fc90caf23e445da35ffeb49c0b"
 os = "freebsd"
 
     [[nghttp2.download]]
-    sha256 = "be35c956a1374b9be0e37a4d7517e524d2480c5ab2fc1cc91f8d5998dd329ab3"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "6877e3ba265a749b7f3437b021263e19b7d02edbffdf1f0812eced275055e33b"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.aarch64-unknown-freebsd.tar.gz"
 [[nghttp2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "83e3c88dc8297358e48539ad00dd745dc8d3b833"
+git-tree-sha1 = "d5f0e3ac7b116962d9a9899028e48003b7c8f468"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "71f63b74dcfb28bfdd59511ab4d23c8a2610ea078128502d93790fdcbaec0c06"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "e76481e79ec414820affdf9a8d7034de6882df2480a2e0605abdd710ab7b7a89"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv6l-linux-gnueabihf.tar.gz"
 [[nghttp2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1566dcee47092f46fa3a3257047ce2de18015f47"
+git-tree-sha1 = "c0d5131e765e5d8d31bc861e3e34d7f53f648e99"
 libc = "musl"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "9b024d9984c09b239ee1669fe8b1661c6b7bd9cc2f86cc10fe912274b3d6464e"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "387fc8240a8b5ae6fdbf5f98b2f00499539d252a9d3d1b98aee8b33d230f6c3e"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv6l-linux-musleabihf.tar.gz"
 [[nghttp2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c18b7219a700058935f21ce753048a0f1b376eb4"
+git-tree-sha1 = "547c1e5520748caa30b56f5c021718128180572e"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "49c0427f26a5343165e031bcd53fed93776e1f4d378dcbbf19ee60cd9f4f9753"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "08f7d25d2d6e696192cc706f4ec9c917a5b9e7c59aca0833cc70631517dde3bb"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv7l-linux-gnueabihf.tar.gz"
 [[nghttp2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "94588421d197b11c8e7a7dce275864ecbf9810b5"
+git-tree-sha1 = "b97557cadc2f2b065156e262a707f22d3898de5b"
 libc = "musl"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "21c50502ff2f4565695255fc39c52754a23e6f4323de5a7122dccc2b886866b8"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "4a9fb313d0cb92eada8ac61ee586b416da6d2565ed5d3241a676af97f44bc3a2"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.armv7l-linux-musleabihf.tar.gz"
 [[nghttp2]]
 arch = "i686"
-git-tree-sha1 = "5a99cad613abbf62c9feacf6c9a259597f2b48fb"
+git-tree-sha1 = "9c0a4cb5cbea7fdbd6ae45c9f01bd068245c5123"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "f215b63db5e5d62c5e13a90c73c0d8032930cb9b77adec86f0641a232dbf49c7"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.i686-linux-gnu.tar.gz"
+    sha256 = "dfc27b226723cd7bcb7250983ec2a8504accc70fc302aab5310448f50865826a"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-linux-gnu.tar.gz"
 [[nghttp2]]
 arch = "i686"
-git-tree-sha1 = "b5706c771266bd8ca698592f09f2be4bdc2a87d4"
+git-tree-sha1 = "f892039744b33a490a65f40266b7c6044591957c"
 libc = "musl"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "9484626cc81af2eb2708dc48cbcd3b8ce16c168b029661511d180359628cef17"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.i686-linux-musl.tar.gz"
+    sha256 = "e0ce83bd9be09f97f53d3a60745037f8378b10a50a9813b914e82e1ee0c2fef4"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-linux-musl.tar.gz"
 [[nghttp2]]
 arch = "i686"
-git-tree-sha1 = "88dbbf0e5bcabcd533fabe26cbf177e9224ead01"
+git-tree-sha1 = "0b066051c131744732340337412132971685ff9c"
 os = "windows"
 
     [[nghttp2.download]]
-    sha256 = "1b33216e4aec0bf24c2482c7de1b3ee886720ea55bef868e0505fddd829ccb39"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.i686-w64-mingw32.tar.gz"
+    sha256 = "928129a761d24fcd7aa7211dc00c6ec9bd578b9f4b7d13692f9798e40a80fe0b"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.i686-w64-mingw32.tar.gz"
 [[nghttp2]]
 arch = "powerpc64le"
-git-tree-sha1 = "94e23eac6d8f483e5ce8b4cfac64e28dafab2a48"
+git-tree-sha1 = "f4e1fe8a1c0ab4a7e045b565dfe4b12d4fe26fcd"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "4fb10f52cb98abe2500f446db08d82b6a606b691dea961c500a5e4d1c0f07205"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "06f6bab6ab190b362c4e2213bd2cacaa9c35924f10160a62c8e74fab36f5f183"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.powerpc64le-linux-gnu.tar.gz"
 [[nghttp2]]
 arch = "riscv64"
-git-tree-sha1 = "c1e9164ebc2d5952fd3559f8fe6d07bbe833bd3d"
+git-tree-sha1 = "fb39a5186941f93a3fc7f743b6801e8fe5686e73"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "1f7a07b839cf56882a3cfa4102c8ca580a831a1e08d3a1cab923406870cd35c1"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "0092933b353c6bdf4f9e7cfd25e1608938e10c17ecd1885d50845d0184d22048"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.riscv64-linux-gnu.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "53a0da47018f9a4a78403cdef08de92b99893801"
+git-tree-sha1 = "d3531d2ed899d6427783f21162325361a241c818"
 os = "macos"
 
     [[nghttp2.download]]
-    sha256 = "6e8579aa5f26cbfb1ef6170116cb6f22aab434f502756dd91bf9afa561d74cce"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "e9de42661579bc9d2ddd16819c5a6f86770a5da23aa8d8fc7ff4ad8bd27c6e23"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-apple-darwin.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "4fa52c9ff10a0084e0ac22b8a5b316237012c73a"
+git-tree-sha1 = "cd487946665e4c657d4acfea077eb07d4775e7e8"
 libc = "glibc"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "1833af2b313ef22bb6c2ce167509d77cb902f7cd1afb44ea085045f2e4bd5008"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "296ca185fc8cb4fac51ab0fb148808f2cf52f0cfca6cc9fe160e561743225ece"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-gnu.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "4fedcd8abe4feda2091e2a4da84e6c76158e5012"
+git-tree-sha1 = "71b235bc70b8a6b692c95781060c33f2d9247082"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[nghttp2.download]]
-    sha256 = "022046c5369ad3da155aa92853f9d15ee86fa237c5e5c53d3c4b5eac33b74226"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "8e29ba81d044c905e3825fc1e3151c35aee6f26bd0f3d198c3161e5f4261de3c"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "c08d67c14566b2976ffe471fce988bdfe02bdbe0"
+git-tree-sha1 = "f358cac8c32cb5f80eec8ce7875d62682e4fb17c"
 libc = "musl"
 os = "linux"
 
     [[nghttp2.download]]
-    sha256 = "6f8ea2e8e3746ae1159e6fd601e4eb3cd2710baf5996c8a22669ef70eac26f0a"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-linux-musl.tar.gz"
+    sha256 = "f1154298753cb8bbb916af53d282c2b3b888e82c57f8f6225c8f31de51cf8464"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-linux-musl.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "47b409708f299db0fa4827bfa9325b75bdaabd2c"
+git-tree-sha1 = "ccb86200ee62595365227e190c455467759a1065"
 os = "freebsd"
 
     [[nghttp2.download]]
-    sha256 = "90952fcb0cfc3caf860bfb19ca86406ed5d6e10257c2b3bd30567836c9ffd8c9"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "221a411941e51aa176cd0a0f78cbac5eed8a1b9f99ddb7a4dd34e68ac05f923f"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-unknown-freebsd.tar.gz"
 [[nghttp2]]
 arch = "x86_64"
-git-tree-sha1 = "643597f6e95c81710e07e854b44d5715776fb3c2"
+git-tree-sha1 = "535a2106408a39729c9fd6927cb0b020a40619ae"
 os = "windows"
 
     [[nghttp2.download]]
-    sha256 = "9d762bcd8b1d641bbf68e7ccdee65e05b62ac64d31bf7ccabcc03243d7ddca30"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.71.0+0/nghttp2.v1.71.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "8e987d53c224f80c7ab2febb743038edfe21efc382d3ae4f6a8b57f9fc76fb66"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp2_jll.jl/releases/download/nghttp2-v1.72.0+0/nghttp2.v1.72.0.x86_64-w64-mingw32.tar.gz"
